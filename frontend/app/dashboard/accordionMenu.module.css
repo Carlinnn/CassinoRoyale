@@ -1,0 +1,52 @@
+.accordionMenu {
+  position: relative;
+  display: inline-block;
+}
+
+.accordionButton {
+  background: none;
+  border: none;
+  color: #FFD700;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 0 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.menuContent {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: 120%;
+  background: #18141A;
+  border: 1px solid #FFD700;
+  border-radius: 8px;
+  min-width: 180px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+  z-index: 10;
+  flex-direction: column;
+  padding: 10px 0;
+}
+
+.accordionMenu.open .menuContent {
+  display: flex;
+}
+
+.menuItem {
+  color: #FFD700;
+  background: none;
+  border: none;
+  text-align: left;
+  width: 100%;
+  padding: 10px 18px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.menuItem:hover {
+  background: #FFD70022;
+}

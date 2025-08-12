@@ -1,0 +1,128 @@
+:root {
+  --background: #18141A;
+  --gold: #FFD700;
+  --gold-gradient: linear-gradient(90deg, #FFD700 0%, #FFC300 100%);
+  --deep-red: #B80028;
+  --neon-red: #FF1744;
+  --metallic-gray: #A7A9AC;
+  --silver: #E0E0E0;
+  --white: #FFFFFF;
+  --button-primary: #B80028;
+  --button-secondary: #FFD700;
+  --button-text: #18141A;
+  --button-text-alt: #FFFFFF;
+  --text-primary: #FFFFFF;
+  --text-secondary: #A7A9AC;
+  --text-highlight: #FFD700;
+  --poker-table-green: #145A32;
+  --chip-blue: #1E88E5;
+  --chip-red: #D32F2F;
+  --chip-black: #212121;
+  --neon-accent: #39FF14;
+}
+
+.background {
+  min-height: 100vh;
+  background: var(--background);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.registerBox {
+  background: rgba(24, 20, 26, 0.98);
+  border-radius: 18px;
+  box-shadow: 0 8px 32px 0 rgba(0,0,0,0.45);
+  padding: 48px 36px 36px 36px;
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  border: 1.5px solid var(--gold);
+}
+
+.title {
+  font-size: 2.1rem;
+  font-weight: bold;
+  color: var(--gold);
+  text-align: center;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+  background: var(--gold-gradient);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  text-align: center;
+  margin-bottom: 28px;
+  font-size: 1.05rem;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.inputGroup label {
+  color: var(--text-highlight);
+  font-size: 1rem;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.inputGroup input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1.5px solid var(--metallic-gray);
+  background: var(--background);
+  color: var(--text-primary);
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.inputGroup input:focus {
+  border: 1.5px solid var(--gold);
+  box-shadow: 0 0 0 2px rgba(255,215,0,0.12);
+}
+
+.registerButton {
+  margin-top: 8px;
+  padding: 12px 0;
+  border-radius: 8px;
+  border: none;
+  background: var(--gold-gradient);
+  color: var(--button-text);
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 2px 8px 0 rgba(255,215,0,0.10);
+  transition: background 0.2s, color 0.2s;
+}
+
+.registerButton:hover {
+  background: var(--deep-red);
+  color: var(--button-text-alt);
+}
+
+.links {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 18px;
+}
+
+.links a {
+  color: var(--neon-red);
+  text-decoration: none;
+  font-size: 0.98rem;
+  transition: color 0.2s;
+}
+
+.links a:hover {
+  color: var(--gold);
+}
